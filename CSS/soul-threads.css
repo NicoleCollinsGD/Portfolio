@@ -16,9 +16,9 @@
     --midnight-purple: #302D5F;
     --pale-lavender: #EDDFEE;
 
-    --soul-red: #32151F;
-    --dark-wine: #190B12;
-    --muted-crimson: #501E28;
+    --soul-red: #6A1F2B;
+    --deep-red: #3D121A;
+    --soft-red-glow: rgba(106, 31, 43, 0.35);
 
     --soul-black: #0D0D0D;
     --soul-muted: #B6ADC7;
@@ -26,18 +26,29 @@
     margin: 0;
     min-height: 100vh;
 
-    background-color: var(--soul-red);
+    background-color: var(--soul-black);
 
     background-image:
         radial-gradient(
-            ellipse at 80% 10%,
-            #501E28 0%,
-            transparent 55%
+            ellipse at 15% 20%,
+            var(--soft-red-glow) 0%,
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(61, 18, 26, 0.30) 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 70% 75%,
+            rgba(106, 31, 43, 0.22) 0%,
+            transparent 42%
         ),
         linear-gradient(
-            145deg,
-            #32151F 0%,
-            #190B12 100%
+            160deg,
+            #0D0D0D 0%,
+            #140A0F 45%,
+            #0D0D0D 100%
         );
 
     background-attachment: fixed;
@@ -46,21 +57,6 @@
     font-family: 'Oxanium', sans-serif;
     overflow-x: hidden;
 }
-
-.soul-threads-page::before,
-.soul-threads-page::after {
-    content: none;
-}
-
-.soul-threads-page * {
-    box-sizing: border-box;
-}
-
-.soul-threads-page img {
-    max-width: 100%;
-    height: auto;
-}
-
 
 /* =========================================
    NAVIGATION
