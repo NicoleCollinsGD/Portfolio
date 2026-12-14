@@ -28,7 +28,7 @@ body.soul-threads-page {
     background: #08070A;
     color: var(--st-pale);
     font-family: 'Oxanium', sans-serif;
-    overflow-x: hidden;
+    overflow: hidden;
     position: relative;
     isolation: isolate;
 }
@@ -64,7 +64,7 @@ body.soul-threads-page img {
 
 body.soul-threads-page::before {
     content: "";
-    position: fixed;
+    position: absolute;
     inset: -20%;
     pointer-events: none;
     z-index: 0;
@@ -94,7 +94,7 @@ body.soul-threads-page::before {
 
 body.soul-threads-page::after {
     content: "";
-    position: fixed;
+    position: absolute;
     inset: -15%;
     pointer-events: none;
     z-index: 0;
@@ -482,15 +482,4 @@ body.soul-threads-page .system-bar {
 
     font-size: 12px;
     letter-spacing: 6px;
-}
-/* SOUL THREADS // EXPANDED SWIRLS */
-
-body.soul-threads-page::before {
-    position: absolute;
-    inset: -20%;
-}
-
-body.soul-threads-page::after {
-    position: absolute;
-    inset: -15%;
 }
