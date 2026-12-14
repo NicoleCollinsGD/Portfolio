@@ -470,3 +470,16 @@ body.soul-threads-page .archive-entry:hover span {
         position: absolute;
     }
 }
+/* SOUL THREADS // HEADER ALIGNMENT */
+
+body.soul-threads-page .system-bar {
+    min-height: 100px;
+    box-sizing: content-box;
+    padding: 14px 24px;
+
+    background: #302D5F;
+    border-bottom: 1px solid #7272B3;
+
+    font-size: 12px;
+    letter-spacing: 6px;
+}
