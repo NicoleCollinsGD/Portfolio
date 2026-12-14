@@ -483,3 +483,21 @@ body.soul-threads-page .system-bar {
     font-size: 12px;
     letter-spacing: 6px;
 }
+/* SOUL THREADS // CONTENT VISIBILITY */
+
+body.soul-threads-page {
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+body.soul-threads-page .st-main,
+body.soul-threads-page .system-bar {
+    position: relative;
+    z-index: 10;
+    visibility: visible;
+    opacity: 1;
+}
+
+body.soul-threads-page .st-main {
+    display: block;
+}
