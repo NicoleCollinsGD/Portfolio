@@ -483,21 +483,20 @@ body.soul-threads-page .system-bar {
     font-size: 12px;
     letter-spacing: 6px;
 }
-/* SOUL THREADS // CONTENT VISIBILITY */
+/* SOUL THREADS // BACKGROUND LAYER FIX */
 
 body.soul-threads-page {
-    overflow-x: hidden;
-    overflow-y: visible;
+    overflow: visible;
+    overflow-x: clip;
 }
 
-body.soul-threads-page .st-main,
-body.soul-threads-page .system-bar {
+body.soul-threads-page::before,
+body.soul-threads-page::after {
+    z-index: -1;
+}
+
+body.soul-threads-page > header,
+body.soul-threads-page > main {
     position: relative;
-    z-index: 10;
-    visibility: visible;
-    opacity: 1;
-}
-
-body.soul-threads-page .st-main {
-    display: block;
+    z-index: 1;
 }
