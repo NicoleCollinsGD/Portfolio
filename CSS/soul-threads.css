@@ -46,3 +46,9 @@
             transparent 61%
         );
 }
+.soul-threads-wordmark {
+    display: block;
+    width: min(100%, 720px);
+    height: auto;
+    margin: 0 0 24px;
+}
