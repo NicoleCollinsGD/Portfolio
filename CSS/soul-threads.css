@@ -50,5 +50,12 @@
     display: block;
     width: min(100%, 860px);
     height: auto;
-    margin: 0 0 24px;
+    margin: 0;
+}
+
+/* WORDMARK // DESCRIPTION SPACING */
+
+.soul-threads-content .project-intro {
+    margin-top: 12px;
+    margin-bottom: 12px;
 }
