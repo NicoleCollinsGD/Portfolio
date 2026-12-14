@@ -57,6 +57,30 @@
     font-family: 'Oxanium', sans-serif;
     overflow-x: hidden;
 }
+/* SOUL THREADS — BACKGROUND OVERRIDE */
+
+body.soul-threads-page {
+    background: #080808 !important;
+
+    background-image:
+        radial-gradient(
+            ellipse at 10% 20%,
+            rgba(120, 15, 35, 0.25),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 90% 65%,
+            rgba(95, 10, 25, 0.20),
+            transparent 45%
+        ) !important;
+
+    background-attachment: fixed;
+}
+
+body.soul-threads-page::before,
+body.soul-threads-page::after {
+    display: none !important;
+}
 
 /* =========================================
    NAVIGATION
