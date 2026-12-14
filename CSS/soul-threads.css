@@ -483,3 +483,14 @@ body.soul-threads-page .system-bar {
     font-size: 12px;
     letter-spacing: 6px;
 }
+/* SOUL THREADS // EXPANDED SWIRLS */
+
+body.soul-threads-page::before {
+    position: absolute;
+    inset: -20%;
+}
+
+body.soul-threads-page::after {
+    position: absolute;
+    inset: -15%;
+}
