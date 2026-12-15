@@ -15,42 +15,42 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             name: "Azure Magenta",
             image: "../ST_1.png",
-            colors: ["#568BC9", "#C349A3", "#EDDFEE"],
+            colors: ["#e4dcd1", "#577dbd", "#c26dac"],
             accent: "#C349A3"
         },
 
         {
             name: "Chocolate Turquoise",
             image: "../ST_2.png",
-            colors: ["#50352F", "#55C3BF", "#C7AB91"],
+            colors: ["#3b302d", "#419fa6", "#ffffff"],
             accent: "#55C3BF"
         },
 
         {
             name: "Boneyard Violet",
             image: "../ST_3.png",
-            colors: ["#D6CBB1", "#8950CD"],
+            colors: ["#d1c7b2", "#6b4199"],
             accent: "#8950CD"
         },
 
         {
             name: "Emerald Gold",
             image: "../ST_4.png",
-            colors: ["#287B59", "#C9A34E", "#E3D8B8"],
+            colors: ["#e4dcd1", "#44796d", "#ba853b"],
             accent: "#C9A34E"
         },
 
         {
             name: "Cherry Brownie",
             image: "../ST_5.png",
-            colors: ["#A32D46", "#54352D", "#CB897C"],
+            colors: ["#dd8876", "#230700", "#a31c40"],
             accent: "#CB897C"
         },
 
         {
             name: "Aqua Pink",
             image: "../ST_6.png",
-            colors: ["#72D5D9", "#E797C0"],
+            colors: ["#dbb0b4", "#6b4199"],
             accent: "#E797C0"
         }
 
