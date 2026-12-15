@@ -543,4 +543,76 @@
     }
 
 }
+/* =========================================
+   ABOUT NICOLE // MOBILE OPTIMIZATION
+   ========================================= */
 
+@media (max-width: 768px) {
+
+    /* HEADER LAYOUT */
+
+    .about-header-system,
+    .about-header-with-cursor {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .about-page .project-header {
+        margin-bottom: 30px;
+    }
+
+    /* REMOVE CURSOR CUSTOMIZATION ON MOBILE */
+
+    .about-page .cursor-system {
+        display: none;
+    }
+
+    /* ABOUT NICOLE WORDMARK */
+
+    .about-title-image {
+        width: 100%;
+        max-width: 380px;
+        margin: 15px 0 20px;
+        transform: none;
+    }
+
+    .about-title-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* PROFILE SECTION */
+
+    .about-profile {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+        margin: 60px auto;
+    }
+
+    .profile-image-system {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+    }
+
+    /* DECORATIVE PURPLE DRAGON */
+
+    .introduction-label {
+        position: relative;
+        padding-right: 100px;
+        min-height: 80px;
+    }
+
+    .introduction-dragon {
+        display: block;
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        left: auto;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        object-fit: contain;
+    }
+
+}
