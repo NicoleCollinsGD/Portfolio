@@ -171,3 +171,35 @@ document.addEventListener("DOMContentLoaded", () => {
     showMat(0);
 
 });
+// SOUL THREADS // SOCIAL CAMPAIGN INTERACTION
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const socialCards = document.querySelectorAll(
+        ".st-social-card"
+    );
+
+    socialCards.forEach(card => {
+
+        card.addEventListener("click", event => {
+
+            const desktopHover = window.matchMedia(
+                "(hover: hover) and (pointer: fine)"
+            ).matches;
+
+            if (desktopHover && event.detail !== 0) return;
+
+            const revealed = card.classList.toggle(
+                "is-revealed"
+            );
+
+            card.setAttribute(
+                "aria-pressed",
+                String(revealed)
+            );
+
+        });
+
+    });
+
+});
