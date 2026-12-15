@@ -479,3 +479,122 @@
     }
 }
 
+
+/* SOUL THREADS // PACKAGING DESIGN */
+
+.st-packaging-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 80px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3A303F;
+    font-family: 'Turret Road', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #A78BFA;
+}
+
+/* THANK YOU CARDS */
+
+.st-packaging-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.st-packaging-item {
+    min-width: 0;
+}
+
+.st-packaging-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border: 1px solid #3A303F;
+}
+
+.st-packaging-caption {
+    margin-top: 12px;
+    font-family: 'Turret Road', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #8E8995;
+}
+
+.st-packaging-description {
+    max-width: 650px;
+    margin-top: 30px;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #8E8995;
+}
+
+/* CUSTOM BAG DESIGN */
+
+.st-packaging-feature {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 60px;
+}
+
+.st-packaging-feature .st-packaging-item {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.st-packaging-info h3 {
+    font-family: 'Audiowide', sans-serif;
+    font-size: clamp(24px, 4vw, 38px);
+    line-height: 1.2;
+    color: #EDDFEE;
+    margin-bottom: 25px;
+}
+
+.st-packaging-info > p {
+    max-width: 450px;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #8E8995;
+}
+
+.st-packaging-specs {
+    margin-top: 30px;
+    border-top: 1px solid #3A303F;
+}
+
+.st-packaging-specs p {
+    padding: 15px 0;
+    margin: 0;
+    border-bottom: 1px solid #3A303F;
+    font-family: 'Turret Road', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #A78BFA;
+}
+
+/* MOBILE PACKAGING */
+
+@media (max-width: 768px) {
+
+    .st-packaging-grid,
+    .st-packaging-feature {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .st-packaging-header {
+        font-size: 10px;
+    }
+
+    .st-packaging-feature .st-packaging-item {
+        max-width: 400px;
+    }
+}
