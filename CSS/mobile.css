@@ -1,1 +1,268 @@
 
+/* =========================================
+   NICO.EXE // MOBILE OPTIMIZATION
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    /* SYSTEM BAR */
+
+    .system-bar {
+        padding: 10px 18px;
+        gap: 12px;
+        font-size: 10px;
+        letter-spacing: 2px;
+        box-sizing: border-box;
+    }
+
+    .system-left {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .home-system-logo {
+        width: 45px !important;
+        height: 45px !important;
+        margin-right: 0;
+    }
+
+    .system-center {
+        display: none;
+    }
+
+    .system-right {
+        font-size: 9px;
+        letter-spacing: 1px;
+        text-align: right;
+    }
+
+
+    /* HOMEPAGE // HERO */
+
+    .home-hero {
+        min-height: auto;
+        padding: 80px 24px 60px;
+        box-sizing: border-box;
+    }
+
+    .hero-status {
+        font-size: 9px;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+    }
+
+    .name-lockup {
+        position: relative;
+        width: 100%;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(42px, 14vw, 100px);
+        line-height: 0.88;
+        letter-spacing: -3px;
+    }
+
+    .name-dragon {
+        display: none;
+    }
+
+    .home-hero .hero-description {
+        margin: 25px 0 30px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: #A9A3AE;
+    }
+
+
+    /* HOMEPAGE // NAVIGATION BUTTONS */
+
+    .hero-links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hero-links .archive-entry {
+        width: 100%;
+        min-height: 48px;
+        box-sizing: border-box;
+        justify-content: space-between;
+        padding: 15px 18px;
+    }
+
+
+    /* ARCHIVE // DROPDOWN MENU */
+
+    .archive-menu {
+        width: calc(100% - 48px);
+    }
+
+    .archive-menu.open {
+        margin: 0 auto 50px;
+        max-height: 1000px;
+    }
+
+    .archive-menu-header {
+        padding: 15px 12px;
+        font-size: 8px;
+        letter-spacing: 1px;
+        gap: 10px;
+    }
+
+    .archive-file-list a {
+        grid-template-columns: 32px minmax(0, 1fr) 15px;
+        padding: 18px 12px;
+        gap: 6px;
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        overflow-wrap: anywhere;
+    }
+
+    .archive-file-list a strong {
+        opacity: 1;
+        transform: none;
+    }
+
+    .archive-file-list a:hover {
+        padding-left: 12px;
+    }
+
+
+    /* SELECTED WORK // ARCHIVE */
+
+    .archive {
+        width: calc(100% - 48px);
+        margin: 60px auto 120px;
+    }
+
+    .archive-header {
+        gap: 12px;
+        padding-bottom: 20px;
+    }
+
+    .archive-header h2 {
+        font-size: clamp(28px, 8vw, 42px);
+        letter-spacing: -1px;
+    }
+
+    .archive-count {
+        font-size: 9px;
+        letter-spacing: 1px;
+        flex-shrink: 0;
+    }
+
+
+    /* SELECTED WORK // PROJECT CARDS */
+
+    .project-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+        padding: 40px 0;
+    }
+
+    .project-card .project-number {
+        margin: 0;
+    }
+
+    .project-info {
+        padding: 0;
+    }
+
+    .project-info h3 {
+        font-size: clamp(28px, 8vw, 42px);
+        letter-spacing: -1px;
+    }
+
+    .project-description {
+        font-size: 15px;
+        margin: 20px 0;
+        color: #A9A3AE;
+    }
+
+    .project-type {
+        margin-bottom: 15px;
+    }
+
+    .project-link {
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+
+    .project-preview {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+
+    /* COMPANION.EXE // MOBILE */
+
+    .dragon-companion {
+        width: 75px;
+        padding: 6px;
+        right: 10px;
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        box-sizing: border-box;
+    }
+
+    .dragon-status {
+        font-size: 6px;
+        letter-spacing: 0.5px;
+        margin-bottom: 5px;
+    }
+
+    .dragon-display {
+        height: 42px;
+    }
+
+    .dragon-placeholder {
+        font-size: 25px;
+    }
+
+    .dragon-name {
+        display: none;
+    }
+
+
+    /* SYSTEM MESSAGE // MOBILE */
+
+    .system-message {
+        width: 155px;
+        padding: 8px 10px;
+        left: 10px;
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        font-size: 7px;
+        letter-spacing: 0.5px;
+        box-sizing: border-box;
+    }
+
+    .message-prefix {
+        font-size: 6px;
+        letter-spacing: 1px;
+        margin-bottom: 4px;
+    }
+
+    .system-diagnostics {
+        display: none;
+    }
+
+}
+
+
+/* TOUCHSCREEN // CURSOR EFFECTS */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .cursor-trail,
+    .custom-cursor {
+        display: none !important;
+    }
+
+    body {
+        cursor: auto !important;
+    }
+
+}
+
