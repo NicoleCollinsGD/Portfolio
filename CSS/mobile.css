@@ -266,3 +266,246 @@
 
 }
 
+/* =========================================
+   NICO.EXE // MOBILE PROJECT PAGES
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    /* PROJECT NAVIGATION */
+
+    .system-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .system-identity {
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .system-identity span,
+    .about-system-bar .system-identity span {
+        font-size: 9px;
+        letter-spacing: 1px;
+        line-height: 1.4;
+    }
+
+    .back-link {
+        font-size: 9px;
+        letter-spacing: 1px;
+        text-align: right;
+        flex-shrink: 0;
+    }
+
+
+    /* PROJECT PAGE // GLOBAL SPACING */
+
+    .project-page {
+        padding: 50px 24px 60px;
+        box-sizing: border-box;
+    }
+
+    .project-header {
+        margin: 0 auto 50px;
+    }
+
+    .project-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+        line-height: 1.5;
+        margin-bottom: 25px;
+    }
+
+    .project-header h1 {
+        font-size: clamp(28px, 7.5vw, 58px);
+        line-height: 0.95;
+        letter-spacing: -1.5px;
+        overflow-wrap: anywhere;
+    }
+
+    .project-intro {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-top: 25px;
+        color: #A9A3AE;
+    }
+
+
+    /* PROJECT DATA */
+
+    .project-data {
+        margin: 60px auto 0;
+    }
+
+    .data-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .data-item {
+        padding: 20px 12px;
+        border-right: 1px solid #2A2530;
+        border-bottom: 1px solid #2A2530;
+        min-width: 0;
+    }
+
+    .data-item:nth-child(even) {
+        border-right: none;
+    }
+
+    .data-item:last-child {
+        grid-column: 1 / -1;
+        border-right: none;
+        border-bottom: none;
+    }
+
+    .data-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .data-value {
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* PROJECT OVERVIEW */
+
+    .project-overview {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        margin: 70px auto;
+    }
+
+    .overview-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .overview-text {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+
+    /* PROJECT SECTIONS */
+
+    .work-section,
+    .visual-details {
+        margin: 80px auto;
+        padding: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-number {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(30px, 8vw, 48px);
+        line-height: 1;
+        letter-spacing: -1.5px;
+        overflow-wrap: anywhere;
+    }
+
+    .section-description {
+        margin-top: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: #A9A3AE;
+    }
+
+
+    /* PROJECT IMAGES */
+
+    .project-hero-image,
+    .work-feature,
+    .detail-feature {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin-left: 0;
+    }
+
+    .work-feature,
+    .detail-feature {
+        margin-top: 45px;
+    }
+
+    .project-page img {
+        max-width: 100%;
+    }
+
+    .image-label,
+    .work-feature .image-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .work-feature .image-label {
+        position: static;
+        margin: 0;
+        padding: 8px;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* PROJECT CLOSING */
+
+    .project-closing {
+        margin: 90px auto 50px;
+        padding: 0;
+    }
+
+    .closing-line {
+        margin-bottom: 40px;
+    }
+
+    .project-closing h2 {
+        font-size: clamp(30px, 9vw, 50px);
+        letter-spacing: -1.5px;
+        line-height: 1;
+        overflow-wrap: anywhere;
+    }
+
+    .closing-description {
+        font-size: 16px;
+        margin: 25px auto 35px;
+    }
+
+
+    /* PREVIOUS / NEXT PROJECT */
+
+    .project-navigation {
+        width: 100%;
+        margin: 0 auto 50px;
+        padding-top: 25px;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    .project-nav {
+        gap: 8px;
+        font-size: 9px;
+        letter-spacing: 1px;
+        line-height: 1.4;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .project-nav strong {
+        font-size: 16px;
+    }
+
+}
+
