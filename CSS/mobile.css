@@ -508,4 +508,39 @@
     }
 
 }
+/* =========================================
+   HOLLYTHREAD // MOBILE OPTIMIZATION
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    /* NEWSPAPER SECTION */
+
+    .newspaper-section {
+        width: 100%;
+        max-width: 100%;
+        margin: 80px auto;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .newspaper-piece {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .newspaper-piece img {
+        width: 100%;
+        height: auto;
+    }
+
+    .archive-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+    }
+
+}
 
